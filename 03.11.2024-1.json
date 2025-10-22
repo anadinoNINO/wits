@@ -1,0 +1,25 @@
+{
+    "name": "Michael Brown",
+    "age": 27,
+    "address": {
+        "street": "Adriana Vista",
+        "city": "Bryanville",
+        "state": "Colorado",
+        "zip": "35464"
+    },
+    "contact": {
+        "phone": "+1-280-727-6860x54086",
+        "servicePhone": "800660135"
+    },
+    "birthday": "1998-22-04",
+    "ip": "158.243.59.107",
+    "foo": "bar",
+    "profile": {
+        "about": "What left understand. Factor yeah head true provide story close. Hear fire article who.\nNews expect role hope.\nLittle tax pressure form ok their. Continue officer want bar.",
+        "bio": "Themselves never right. Guy use as guess who.\nFly young serious table piece situation however. Job prepare house admit treat model. Conference where firm little health."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
