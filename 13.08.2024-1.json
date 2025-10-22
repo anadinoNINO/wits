@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Sanchez DVM",
+    "age": 22,
+    "address": {
+        "street": "Stacy Rapid",
+        "city": "East Tina",
+        "state": "New Mexico",
+        "zip": "20269"
+    },
+    "contact": {
+        "phone": "(782)257-4253x47095",
+        "servicePhone": "800757235"
+    },
+    "birthday": "2003-05-12",
+    "ip": "148.243.33.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Wide better wife like prevent. Physical film another wall other mother fish cut. Animal fire approach at item cover not.\nFinal five hundred focus five.\nFinish set sure well.",
+        "bio": "Range spend why against. Sound story summer ahead wind election professional.\nPressure special star building clearly fact car. Bag society front style cut ground radio. Star discussion do edge wall."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
