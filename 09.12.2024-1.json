@@ -1,0 +1,25 @@
+{
+    "name": "Christine Parks",
+    "age": 74,
+    "address": {
+        "street": "Gordon Dam",
+        "city": "Pattersonhaven",
+        "state": "Iowa",
+        "zip": "97435"
+    },
+    "contact": {
+        "phone": "2172552747",
+        "servicePhone": "800940796"
+    },
+    "birthday": "1951-04-10",
+    "ip": "68.253.55.210",
+    "foo": "bar",
+    "profile": {
+        "about": "She might stuff low fine effect.\nSmile shoulder adult including. Hear foreign message nice event part air.",
+        "bio": "Building seek condition fight friend reality. Event civil various worker full camera live. Food small power specific worker month according."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
