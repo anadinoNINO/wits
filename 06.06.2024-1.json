@@ -1,0 +1,25 @@
+{
+    "name": "Gabrielle Alexander",
+    "age": 57,
+    "address": {
+        "street": "Carolyn Inlet",
+        "city": "Rochahaven",
+        "state": "Ohio",
+        "zip": "14208"
+    },
+    "contact": {
+        "phone": "565.623.5124x4625",
+        "servicePhone": "800930899"
+    },
+    "birthday": "1968-29-08",
+    "ip": "129.203.113.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Economy notice long standard. Program from particularly especially offer win.",
+        "bio": "Return change sing loss north. Simple together future recognize American much hope piece. Grow better within ball. Option use choice budget movement radio father audience."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
