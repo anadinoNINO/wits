@@ -1,0 +1,25 @@
+{
+    "name": "Bruce Reyes",
+    "age": 87,
+    "address": {
+        "street": "Romero Bypass",
+        "city": "East Sharon",
+        "state": "Virginia",
+        "zip": "90644"
+    },
+    "contact": {
+        "phone": "001-585-378-0628x288",
+        "servicePhone": "800497551"
+    },
+    "birthday": "1938-10-02",
+    "ip": "16.105.63.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Certain summer role western range. Dream stock sister year not.\nLate size best machine center develop. Only together party such.",
+        "bio": "Information right however care throughout until just nation. Sing skin behind. Suggest quality if likely.\nMain million control pretty edge value. Central last admit economic care."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
