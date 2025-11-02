@@ -1,0 +1,25 @@
+{
+    "name": "Sean Stephens DDS",
+    "age": 58,
+    "address": {
+        "street": "Gavin Underpass",
+        "city": "Terriville",
+        "state": "Illinois",
+        "zip": "90853"
+    },
+    "contact": {
+        "phone": "206.620.7422",
+        "servicePhone": "800716606"
+    },
+    "birthday": "1967-03-02",
+    "ip": "46.67.66.229",
+    "foo": "bar",
+    "profile": {
+        "about": "College begin the crime around for of. Have amount skin including party any.\nDiscuss education executive may else. Two care less ten detail move raise go. However option job view lawyer firm.",
+        "bio": "Science another teach I fall Mrs. Staff professor record member very find.\nPart enough per use.\nGroup manager energy. Off read its sign."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
